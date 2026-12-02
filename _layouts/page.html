@@ -6,8 +6,8 @@
   <title>{% unless page.url == '/' %}{{ page.title | escape }} · {% endunless %}{{ site.title | escape }}</title>
   <meta name="description" content="{{ page.description | default: site.description | escape }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <script src="{{ '/assets/site.js' | relative_url }}"></script>
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
-  <meta name="theme-color" content="#faf9f6">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -17,20 +17,78 @@
       <nav aria-label="Main navigation">
         <ul>
           {% for item in site.data.navigation %}
+          {% if item.seminar_menu %}
+          <li class="seminar-nav">
+            <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+            <details id="seminar-menu">
+              <summary aria-label="Choose a seminar" title="Choose a seminar"><span aria-hidden="true">▾</span></summary>
+              <ul>
+                {% assign seminars = site.pages | where_exp: 'entry', 'entry.seminar_order != nil' | sort: 'seminar_order' %}
+                {% for seminar in seminars %}
+                <li><a href="{{ seminar.url | relative_url }}"{% if page.url == seminar.url %} aria-current="page"{% endif %}>{{ seminar.title | escape }}</a></li>
+                {% endfor %}
+              </ul>
+            </details>
+          </li>
+          {% else %}
           <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+          {% endif %}
           {% endfor %}
         </ul>
       </nav>
+      <div class="header-tools" hidden>
+        <button type="button" id="open-search" class="icon-button" title="Search site" aria-label="Search site" aria-haspopup="dialog" aria-controls="site-search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
+          <kbd id="search-shortcut" aria-hidden="true" hidden></kbd>
+        </button>
+        <button type="button" id="toggle-theme" class="icon-button" title="Dark theme" aria-label="Dark theme" aria-pressed="false">
+          <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14A8.8 8.8 0 0 1 10 3.5 8.8 8.8 0 1 0 20.5 14Z"/></svg>
+          <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+        </button>
+      </div>
     </div>
   </header>
+  <dialog id="site-search" aria-labelledby="search-title">
+    <div class="search-heading">
+      <h2 id="search-title">Search site</h2>
+      <button type="button" class="icon-button" id="close-search" aria-label="Close search" title="Close search (Esc)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <input id="search-query" type="search" aria-label="Search pages" placeholder="Search pages…" autocomplete="off">
+    <p id="search-status" role="status" class="visually-hidden"></p>
+    <ul id="search-results"></ul>
+  </dialog>
+  <template id="search-index">
+    {% assign searchable = site.pages | sort: 'url' %}
+    {% for entry in searchable %}
+      {% if entry.title and entry.url != '/404.html' %}
+        <a href="{{ entry.url | relative_url }}" data-title="{{ entry.title | escape }}">{{ entry.content | markdownify | strip_html | normalize_whitespace | escape_once }}</a>
+      {% endif %}
+    {% endfor %}
+  </template>
+  <div class="reading-layout">
+  <nav class="section-nav" aria-label="Page sections" hidden>
+    <details>
+      <summary>Contents</summary>
+      <ul></ul>
+    </details>
+  </nav>
   <main id="main" class="content{% if page.wide %} content--wide{% endif %}" tabindex="-1">
     <h1>{{ page.title }}</h1>
     {% if page.photo %}<img class="profile-photo" src="{{ page.photo | relative_url }}" alt="Aleksei Piskunov" width="240" height="245">{% endif %}
     {{ content }}
   </main>
+  </div>
+  <button id="back-to-top" class="icon-button" type="button" aria-label="Back to top" title="Back to top" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg>
+  </button>
   <footer class="site-footer">
     <span>Aleksei Piskunov</span>
-    <a href="https://github.com/aleksei-piskunov">GitHub</a>
+    <span>
+      <a href="https://github.com/aleksei-piskunov">GitHub</a>
+      · <a href="https://www.linkedin.com/in/aleksei-piskunov-math/">LinkedIn</a>
+    </span>
   </footer>
 </body>
 </html>

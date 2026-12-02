@@ -5,20 +5,17 @@ wide: true
 photo: /assets/images/aleksei-piskunov.jpg
 ---
 
-Hello! My name is Aleksei Piskunov and this is my personal website. Since October 2022 I'm a PhD student in mathematics at the [Technion](https://math.technion.ac.il/en/) (Israel) under the supervision of [Howard Nuer](https://sites.google.com/site/howardnuermath/home).
+Hello! My name is Aleksei Piskunov and this is my personal website. Since October 2022, I've been a PhD student in mathematics at the [Technion](https://math.technion.ac.il/en/) (Israel) under the supervision of [Howard Nuer](https://sites.google.com/site/howardnuermath/home).
 
-I'm currently on the job market looking for a post-doc position in Algebraic/Arithmetic geometry or related areas starting winter 2027 or later.
+I'm currently on the job market looking for a postdoctoral position starting in winter 2027 or later, preferably in algebraic or arithmetic geometry or a related area. I’m also interested in applications of algebraic geometry to statistics and machine learning, especially neuroalgebraic geometry.
 
-My main research currently focuses on moduli spaces of sheaves on surfaces of Kodaira dimension zero, but I'm also interested in Algebraic and Arithmetic Geometry in a very broad sense, especially in the derived setting or with connection to Representation Theory.
+My main research currently focuses on moduli spaces of sheaves on surfaces of Kodaira dimension zero, but I'm also interested in algebraic geometry in a very broad sense, especially in the derived setting and in connection with representation theory.
 
-Before the Technion I completed my Bachelor and Master at [HSE University](https://math.hse.ru/en/) (Moscow), where I was studying Geometric Representation Theory and Arithmetic/Algebraic Geometry.
+[Research Statement]({{ '/files/research-statement.pdf' | relative_url }}) · <span class="date-note">Updated 2 December 2026.</span>
 
-<div class="document-links" markdown="1">
+Before joining the Technion, I completed my bachelor’s and master’s degrees at [HSE University](https://math.hse.ru/en/) in Moscow, where I studied geometric representation theory and arithmetic geometry.
 
-[Research Statement]({{ '/files/research-statement.pdf' | relative_url }}) · [CV]({{ '/files/cv.pdf' | relative_url }})  
-<span class="date-note">Both updated 18 October 2026.</span>
-
-</div>
+[CV]({{ '/files/cv.pdf' | relative_url }}) · <span class="date-note">Updated 2 December 2026.</span>
 
 ## Contact
 

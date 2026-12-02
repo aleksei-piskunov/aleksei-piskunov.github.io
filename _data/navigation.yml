@@ -4,5 +4,10 @@
   url: /teaching/
 - title: Talks
   url: /talks/
+- title: Seminars
+  url: /seminars/
+  seminar_menu: true
 - title: Conferences
   url: /conferences/
+- title: Code Projects
+  url: /projects/

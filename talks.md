@@ -20,7 +20,7 @@ permalink: /talks/
 
 ## Selected Expository Talks
 
-### Algebraic Geometry Research Group Learning Seminar, Technion
+### [Algebraic Geometry Research Group Learning Seminar, Technion]({{ '/teaching/algebraic-geometry-seminar/' | relative_url }})
 
 - **2026:** The theta divisor and the non-rationality of the cubic threefold
 - **2025:** Basic results of the Brill-Noether theory for curves
@@ -40,7 +40,7 @@ permalink: /talks/
 <details markdown="1">
 <summary>All Expository Talks</summary>
 
-### Algebraic Geometry Research Group Learning Seminar, Technion (Haifa)
+### [Algebraic Geometry Research Group Learning Seminar, Technion (Haifa)]({{ '/teaching/algebraic-geometry-seminar/' | relative_url }})
 
 - **2026:** The theta divisor and the non-rationality of the cubic threefold
 - **2025:** Basic results of the Brill-Noether theory for curves
@@ -54,7 +54,7 @@ permalink: /talks/
 - **2021:** Knizhnik–Zamolodchikov equations and Lie algebras; Theta functions as Lie algebra characters and sections of a line bundle on an elliptic curve
 - **2019:** Borel–Weil theorem; Gabriel’s theorem
 
-### Pizza Seminar, Technion (Haifa)
+### [Pizza Seminar, Technion (Haifa)]({{ '/teaching/pizza-seminar/' | relative_url }})
 
 - **2026:** 5/8 theorem or how often a finite group is commutative
 - **2025:** Curves have a finite number of symmetries

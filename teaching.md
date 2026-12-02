@@ -7,7 +7,7 @@ permalink: /teaching/
 
 **Teaching Assistant, 2023–2025**
 
-I led problem-solving sessions, designed and graded homework assignments, and graded written examinations.
+I led problem sessions in calculus for engineering students and taught weekly exercises in algebraic geometry. I also held office hours, prepared and graded homework, and graded written examinations. My teaching at the Technion included three semesters at the International School.
 
 - Algebraic Geometry (2024, 2025)
 - Calculus I–II (2023–2024)
@@ -34,16 +34,18 @@ I assessed students’ solutions to problem sets through oral presentations and 
 - Algebra I–III
 - Geometry I
 
-## Other teaching experience
+## [Free University](https://freemoscow.university/)
+
+In fall 2022 I began volunteering at Free University, which offered university courses online at no cost. I led problem sessions in linear algebra and later in abstract algebra, and helped prepare and grade homework for both courses.
+
+## School teaching and tutoring
 
 **2018–2022 — Private Tutor in Mathematics and Physics, Moscow**  
 Tutoring for school-leaving examinations and Olympiads, with additional support for university coursework.
 
-**2015–2018 — Physics Instructor, Maximum Education Center, Moscow**  
+**2015–2018 — Physics Instructor, [Maximum Education Center](https://maximumtest.ru/), Moscow**<br>
 Taught group classes preparing secondary school students for the Russian Unified State Exam in physics.
 
-## Seminar Organization
+## Outreach and expository talks
 
-- **2023–2026:** Co-organizer, Algebraic Geometry Research Group Learning Seminar, Technion.
-- **Spring 2025:** Organizer, Reading Seminar on Abelian Varieties, Technion.
-- **Fall 2024:** Organizer, Reading Seminar on Mixed Hodge Structures, Technion.
+As an undergraduate in Moscow, I gave fifteen-minute public talks on mathematics through the **[15×4](https://15x4.org/)** popular science initiative.
